@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mero cutiee baccha mero Sanu's PTE Garden 💗</title>
+<style>
+:root{--pink:#f6a9c4;--rose:#e879a5;--lav:#c8b9f2;--ink:#493b55;--muted:#81748c;--cream:#fffaf6;--mint:#c8eadb;--line:#f1e4ed;--shadow:0 16px 45px #76506b18}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fff8f7,#f8f3ff 55%,#f3fbf7);color:var(--ink);font-family: ui-rounded,"Trebuchet MS",system-ui,sans-serif;min-height:100vh}
+button,textarea,input{font:inherit}button{cursor:pointer;border:0}
+header{padding:18px clamp(16px,5vw,64px);display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-weight:900;font-size:1.12rem;color:#9d5b85}.logo span{font-size:1.35rem}
+.top-note{font-size:.85rem;color:var(--muted)}
+main{max-width:1120px;margin:auto;padding:12px 20px 60px}
+.hero{position:relative;overflow:hidden;border-radius:30px;padding:clamp(28px,6vw,62px);background:linear-gradient(120deg,#ffe1eb,#eee6ff 65%,#e4f7ef);box-shadow:var(--shadow);min-height:280px}
+.hero:after{content:"✿";position:absolute;right:6%;top:-55px;font-size:240px;color:#fff8;transform:rotate(18deg)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.72rem;font-weight:900;color:#a65c87}
+h1{font-size:clamp(2.1rem,6vw,4.1rem);line-height:1.05;margin:12px 0;color:#654a70;max-width:650px}
+.hero p{font-size:1.05rem;line-height:1.7;max-width:590px;color:#715e79}
+.primary,.secondary,.soft{padding:12px 19px;border-radius:14px;font-weight:800;transition:.2s}
+.primary{background:linear-gradient(110deg,#e982aa,#b79ce9);color:white;box-shadow:0 8px 18px #ce8ebc44}.primary:hover,.secondary:hover,.soft:hover{transform:translateY(-2px)}
+.secondary{background:#fff;color:#8b5c83;border:1px solid var(--line)}.soft{background:#f8edf5;color:#986487}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:34px 2px 16px}.section-head h2{margin:0;font-size:1.45rem}.section-head p{margin:5px 0 0;color:var(--muted);font-size:.9rem}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.skill{background:#fff;border:1px solid #f4e9ef;border-radius:22px;padding:20px;box-shadow:var(--shadow);text-align:left;color:var(--ink);transition:.2s;min-height:160px}
+.skill:hover{transform:translateY(-4px);border-color:#e8b4cf}.skill .emoji{font-size:2rem}.skill h3{margin:12px 0 5px}.skill p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.45}.count{display:inline-block;margin-top:12px;color:#a36b91;font-size:.76rem;font-weight:900}
+.progress-card{margin-top:22px;background:#fff;border-radius:22px;padding:20px;box-shadow:var(--shadow)}
+.progress-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.progress-top h3{margin:0}.bar{height:10px;background:#f5eaf1;border-radius:20px;overflow:hidden;margin-top:14px}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ee91b5,#b8a3ed);border-radius:20px;transition:width .4s}
+.view{display:none}.view.active{display:block}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0;flex-wrap:wrap}
+.back{background:transparent;color:#956588;font-weight:800;padding:8px 0}
+.pill{background:#fff;border:1px solid var(--line);padding:8px 13px;border-radius:99px;color:#94718c;font-size:.82rem;font-weight:800}
+.question-card{background:#fff;border:1px solid var(--line);border-radius:25px;padding:clamp(20px,4vw,34px);box-shadow:var(--shadow)}
+.q-meta{display:flex;justify-content:space-between;align-items:center;color:#a17896;font-size:.83rem;font-weight:800}
+.question-card h2{font-size:1.45rem;line-height:1.35;margin:20px 0 12px}
+.passage{background:#fff8fb;border-left:4px solid #eaa4c2;padding:18px 20px;border-radius:12px;line-height:1.75;color:#66576e;margin:18px 0}
+.options{display:grid;gap:11px;margin:20px 0}
+.option{width:100%;text-align:left;padding:15px 17px;border:1.5px solid #eee3ed;background:#fff;border-radius:14px;color:var(--ink);transition:.15s}
+.option:hover{border-color:#d7b0d0;background:#fffafd}.option.selected{border-color:#b18bd4;background:#f8f2ff}.option.correct{border-color:#76c9a2;background:#effbf4}.option.wrong{border-color:#ef9aaf;background:#fff1f4}
+.feedback{display:none;padding:17px;border-radius:16px;margin:16px 0;line-height:1.6}.feedback.show{display:block}.feedback.good{background:#effaf4;color:#347657}.feedback.try{background:#fff3f5;color:#94546b}
+.actions{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px}
+textarea{width:100%;min-height:180px;padding:16px;border:1.5px solid #eadde9;border-radius:16px;resize:vertical;outline:none;color:var(--ink);background:#fffdfd;line-height:1.65}
+textarea:focus{border-color:#c39bd7;box-shadow:0 0 0 3px #c39bd722}
+.hint{color:var(--muted);font-size:.9rem;line-height:1.6}.sample{display:none;background:#f5f1ff;border-radius:15px;padding:17px;line-height:1.7;margin-top:15px}.sample.show{display:block}
+.listen-box{background:#f5f0ff;border-radius:18px;padding:18px;margin:18px 0}.listen-box button{margin-right:8px}.timer-note{font-size:.82rem;color:var(--muted);margin-top:10px}
+footer{text-align:center;padding:25px;color:#9c8297;font-size:.85rem}
+.confetti{position:fixed;top:-15px;font-size:22px;pointer-events:none;z-index:99;animation:fall 1.8s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(650deg);opacity:0}}
+.heart{color:#e982aa}.hidden{display:none!important}
+@media(max-width:800px){.skills{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){header{align-items:flex-start}.top-note{max-width:135px;text-align:right}.skills{gap:10px}.skill{padding:15px;min-height:150px}.hero{border-radius:22px}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="logo"><span>🌷</span> mero cutiee baccha mero Sanu's PTE Garden</div><div class="top-note">A little practice, a lot of progress <span class="heart">♥</span></div></header>
+<main>
+<section id="home" class="view active">
+ <div class="hero">
+  <div class="eyebrow">A little website made with love</div>
+  <h1>Hello, mero cutiee baccha mero Sanu!<br>Your PTE journey starts here. 💗</h1>
+  <p>One question at a time, one little win at a time. You are capable of wonderful things. Take a breath, believe in yourself, and let's grow your English confidence together.</p>
+  <button class="primary" onclick="openSkill('reading')">Let's practice, mero cutiee baccha mero Sanu ✨</button>
+ </div>
+ <div class="section-head"><div><h2>Choose your practice garden</h2><p>Four skills. A hundred opportunities to shine in each.</p></div><span class="pill">400 practice activities</span></div>
+ <div class="skills">
+  <button class="skill" onclick="openSkill('reading')"><div class="emoji">📖</div><h3>Reading</h3><p>Understand texts, vocabulary and meaning.</p><span class="count">100 QUESTIONS →</span></button>
+  <button class="skill" onclick="openSkill('listening')"><div class="emoji">🎧</div><h3>Listening</h3><p>Listen carefully and catch the key ideas.</p><span class="count">100 QUESTIONS →</span></button>
+  <button class="skill" onclick="openSkill('writing')"><div class="emoji">✍️</div><h3>Writing</h3><p>Build clear, confident academic writing.</p><span class="count">100 PROMPTS →</span></button>
+  <button class="skill" onclick="openSkill('speaking')"><div class="emoji">🎤</div><h3>Speaking</h3><p>Practise fluency, pronunciation and ideas.</p><span class="count">100 PROMPTS →</span></button>
+ </div>
+ <div class="progress-card"><div class="progress-top"><h3>🌱 mero cutiee baccha mero Sanu's progress</h3><strong id="overall">0 / 400 completed</strong></div><div class="bar"><span id="overallbar"></span></div><p class="hint">Every attempt helps you grow. Your progress is saved in this browser.</p></div>
+</section>
+<section id="practice" class="view">
+ <div class="toolbar"><button class="back" onclick="goHome()">← Back to mero cutiee baccha mero Sanu's garden</button><span class="pill" id="skillpill">📖 Reading</span></div>
+ <div class="question-card">
+  <div class="q-meta"><span id="qtype">READING PRACTICE</span><span id="qnumber">Question 1 of 100</span></div>
+  <h2 id="prompt">Question prompt</h2>
+  <div id="content"></div>
+  <div id="feedback" class="feedback"></div>
+  <div class="actions"><button class="secondary" id="prev" onclick="move(-1)">← Previous</button><button class="primary" id="check" onclick="checkAnswer()">Check answer 💗</button><button class="primary hidden" id="next" onclick="move(1)">Next question →</button></div>
+ </div>
+ <p class="hint" style="text-align:center">Remember, mero cutiee baccha mero Sanu: progress is more important than perfection. 🌸</p>
+</section>
+</main>
+<footer>Made especially for mero cutiee baccha mero Sanu <span class="heart">♥</span> Keep going — you're doing better than you think.</footer>
+<script>
+const themes=[
+["urban gardens","Community gardens are becoming popular in crowded cities. Residents share small plots of land to grow vegetables and flowers. These spaces provide fresh produce, encourage exercise and give neighbours a chance to meet. Researchers also note that plants can help cool local areas during hot weather.","Community gardens offer several social and environmental benefits."],
+["public libraries","Modern public libraries offer much more than shelves of books. Many provide free internet access, language classes, quiet study areas and workshops. By adapting to community needs, libraries remain valuable public spaces for people of different ages and backgrounds.","Modern libraries support learning and community life in many ways."],
+["sleep and learning","Sleep plays an important role in memory. During rest, the brain organises information gathered during the day. Students who maintain regular sleep schedules often find it easier to concentrate and recall facts. Experts therefore recommend treating sleep as part of an effective study routine.","Regular sleep supports concentration and memory."],
+["renewable energy","Solar and wind power are expanding as technology becomes more affordable. These sources produce electricity without burning fossil fuels during operation. However, their output depends on weather conditions, so energy storage and improved electricity networks are also important.","Renewable energy is growing, but reliable storage and networks remain important."],
+["urban transport","Cities are investing in public transport, cycling lanes and pedestrian areas to reduce traffic. These options can lower air pollution and make streets safer. Their success depends on reliable services and careful planning that connects residential areas with workplaces.","A mix of well-planned transport options can improve city life."],
+["language learning","Learning another language takes time and regular practice. Short daily activities, such as reading a news article or speaking with a partner, can be more effective than occasional long study sessions. Making mistakes is a normal part of developing confidence.","Consistent, manageable practice helps language learners improve."],
+["ocean research","Oceans influence weather, provide food and support a wide range of life. Scientists study marine ecosystems to understand how pollution and rising temperatures affect them. Their findings help communities make decisions about conservation and sustainable fishing.","Ocean research helps explain environmental change and guide conservation."],
+["museum design","Museums increasingly use interactive displays to help visitors understand complex subjects. Touchscreens, audio guides and hands-on activities can make exhibitions more engaging. Yet clear explanations and accurate objects remain essential to a meaningful visit.","Interactive technology can improve museum learning when used thoughtfully."],
+["workplace flexibility","Flexible working arrangements allow employees to adjust where or when they work. Supporters say this can improve work-life balance and reduce commuting. Organisations still need clear communication and shared expectations to make flexible teams effective.","Flexible work can offer benefits, but it requires good communication."],
+["food waste","Food waste occurs at farms, shops, restaurants and homes. Planning meals, storing food correctly and understanding date labels can reduce the amount thrown away. Community programmes also redistribute safe surplus food to people who need it.","Practical choices throughout the food system can reduce food waste."]
+];
+const listenTexts=[
+"Researchers found that taking short breaks can help people maintain attention during demanding tasks.",
+"The city museum will extend its opening hours on Thursday to welcome evening visitors.",
+"Students are advised to submit their research proposal before the end of the month.",
+"Public transport improvements are expected to reduce journey times across the northern district.",
+"The lecture will examine how technology has changed the way people communicate.",
+"Regular exercise can improve mood as well as physical health.",
+"The university library has introduced a new online service for borrowing digital books.",
+"Climate scientists are studying changes in rainfall patterns across the region.",
+"Successful teamwork depends on clear goals and respectful communication.",
+"The conference registration desk is located beside the main entrance."
+];
+const reading=[], listening=[], writing=[], speaking=[];
+const readTypes=["main idea","detail","inference","purpose","vocabulary"];
+for(let i=0;i<100;i++){
+ let t=themes[i%themes.length], type=readTypes[i%5], correct=t[2];
+ let qs=[
+  `What is the main idea of the passage about ${t[0]}?`,
+  `According to the passage, what is a key point about ${t[0]}?`,
+  `What can be inferred from the passage about ${t[0]}?`,
+  `What is the writer's main purpose in discussing ${t[0]}?`,
+  `Which statement best summarises the passage on ${t[0]}?`
+ ];
+ let wrongs=[
+  "The topic has no meaningful effect on everyday life.",
+  "The passage argues that the subject should be completely avoided.",
+  "The only solution is to spend more money immediately."
+ ];
+ reading.push({prompt:qs[i%5],passage:t[1],options:[correct,wrongs[(i+1)%3],wrongs[(i+2)%3],wrongs[i%3]],answer:0,explain:`The passage focuses on this central point: ${correct}`});
+}
+for(let i=0;i<100;i++){
+ let text=listenTexts[i%listenTexts.length], topics=["short breaks and attention","the museum's Thursday evening hours","the research proposal deadline","faster journeys in the northern district","technology and communication","exercise and emotional wellbeing","a digital book borrowing service","regional rainfall patterns","clear goals and respectful communication","the conference registration location"];
+ let answer=topics[i%topics.length];
+ let distract=["a change to the university's examination policy","the cancellation of a public event","a new shopping centre opening soon"];
+ listening.push({prompt:"Listen to the announcement or short lecture, then choose its main point.",audio:text,options:[answer,distract[(i+1)%3],distract[(i+2)%3],distract[i%3]],answer:0,explain:`The speaker's key message is about ${answer}. Listen again for the important nouns and verbs.`});
+}
+const writeKinds=["Summarize Written Text","Write Essay","Summarize Written Text","Write Essay"];
+const writeTopics=[
+["Some universities offer online courses alongside traditional classroom teaching. Online study can make education more accessible to people who live far from campuses or have work and family responsibilities. However, students may miss face-to-face discussion and need strong time-management skills. Institutions must therefore consider both flexibility and student support when designing courses.","Summarise the passage in one sentence (5–75 words)."],
+["Many cities are creating more public green spaces. Parks provide places for exercise and relaxation, support urban wildlife and can improve air quality. They may also bring communities together. Despite these benefits, green spaces require funding, maintenance and thoughtful planning to ensure that all neighbourhoods can access them.","Summarise the passage in one sentence (5–75 words)."],
+["Some people believe university students should complete work placements as part of their degrees. Do you agree or disagree? Give reasons and examples.","Write an essay of approximately 200–300 words."],
+["Technology has changed the way people access news and information. Discuss the advantages and disadvantages of this development.","Write an essay of approximately 200–300 words."],
+["Regular physical activity is often recommended for people of all ages. Explain why exercise is important and what governments or communities can do to encourage it.","Write an essay of approximately 200–300 words."]
+];
+for(let i=0;i<100;i++){let t=writeTopics[i%writeTopics.length];writing.push({kind:writeKinds[i%4],prompt:t[1],topic:t[0],sample:i%2===0?"The passage explains that this topic offers important benefits, while also requiring careful planning and appropriate support.":"A strong response introduces a clear position, develops two relevant reasons with examples, and finishes with a concise conclusion.",tips:"Aim for a clear structure, accurate grammar, varied vocabulary and a direct response to the task."});}
+const speakTasks=[
+["Read Aloud","Read this sentence clearly and naturally:","Education gives people the knowledge and confidence to make informed decisions."],
+["Repeat Sentence","Listen to the sentence, then repeat it aloud:","A balanced diet and regular exercise contribute to a healthy lifestyle."],
+["Describe Image","Imagine a line graph showing steady growth in online learning from 2018 to 2024. Describe the key trend.","Speak for 30–40 seconds. Mention the overall trend and one comparison."],
+["Retell Lecture","A short lecture explains that bees pollinate many crops, support biodiversity and face threats from habitat loss and pesticide use. Retell the main points.","Speak for 30–40 seconds, keeping the key ideas in a logical order."],
+["Answer Short Question","What do we call a person who designs buildings?","Answer in one or a few words: architect."]
+];
+for(let i=0;i<100;i++){let t=speakTasks[i%speakTasks.length];speaking.push({kind:t[0],prompt:t[1],topic:t[2],tips:["Speak at a steady pace and pronounce word endings clearly.","Focus on fluency; avoid long pauses and unnecessary self-correction.","Organise your ideas with a beginning, key details and a short ending."][i%3]});}
+const banks={reading,listening,writing,speaking};
+const labels={reading:"📖 Reading",listening:"🎧 Listening",writing:"✍️ Writing",speaking:"🎤 Speaking"};
+let skill="reading",index=0,selected=null,completed=JSON.parse(localStorage.getItem("roshniDone")||"{}");
+function openSkill(s){skill=s;index=0;document.getElementById("home").classList.remove("active");document.getElementById("practice").classList.add("active");render();}
+function goHome(){document.getElementById("practice").classList.remove("active");document.getElementById("home").classList.add("active");updateProgress();}
+function render(){
+ selected=null;let q=banks[skill][index], content=document.getElementById("content"),feedback=document.getElementById("feedback");
+ document.getElementById("skillpill").textContent=labels[skill];document.getElementById("qtype").textContent=(q.kind||skill+" practice").toUpperCase();document.getElementById("qnumber").textContent=`Question ${index+1} of 100`;document.getElementById("prompt").textContent=q.prompt;
+ feedback.className="feedback";feedback.textContent="";
+ document.getElementById("prev").disabled=index===0;document.getElementById("check").classList.toggle("hidden",skill==="writing"||skill==="speaking");document.getElementById("next").classList.toggle("hidden",skill!=="writing"&&skill!=="speaking");
+ if(skill==="reading"){content.innerHTML=`<div class="passage">${q.passage}</div>${optionsHTML(q)}`;}
+ if(skill==="listening"){content.innerHTML=`<div class="listen-box"><button class="primary" onclick="playAudio()">▶ Play audio</button><button class="secondary" onclick="playAudio()">↻ Play again</button><div class="timer-note">Listen carefully. You can replay the recording as you practise.</div></div>${optionsHTML(q)}`;}
+ if(skill==="writing"){content.innerHTML=`<div class="passage">${q.topic}</div><p class="hint">${q.tips}</p><textarea id="response" placeholder="Write your response here, mero cutiee baccha mero Sanu..."></textarea><p class="hint">Your writing is not automatically scored. Compare it with the guidance and sample, then ask a teacher or trusted PTE resource for detailed feedback.</p><button class="soft" onclick="toggleSample()">Show sample approach ✨</button><div id="sample" class="sample"><b>Example approach</b><p>${q.sample}</p><p>${q.tips}</p></div>`;}
+ if(skill==="speaking"){content.innerHTML=`<div class="passage">${q.topic}</div><p class="hint">${q.tips}</p><button class="primary" onclick="speakPrompt()">🔊 Hear prompt</button> <button class="secondary" onclick="startSpeech()">🎙️ Practise with microphone</button><p id="speechResult" class="hint">If your browser supports speech recognition, your spoken words may appear here. Otherwise, practise aloud and record yourself on your phone.</p><textarea id="response" placeholder="Optional: write notes about what you said..."></textarea><button class="soft" onclick="toggleSample()">Show practice tips 🌷</button><div id="sample" class="sample"><b>mero cutiee baccha mero Sanu's speaking checklist</b><p>${q.tips} Use clear pronunciation, natural rhythm and relevant details. For read-aloud tasks, say every word accurately; for longer tasks, organise your response logically.</p></div>`;}
+ document.getElementById("next").textContent=index===99?"Finish this skill ✓":"Next question →";
+}
+function optionsHTML(q){return `<div class="options">${q.options.map((o,i)=>`<button class="option" onclick="choose(${i},this)">${String.fromCharCode(65+i)}. ${o}</button>`).join("")}</div>`}
+function choose(i,el){if(document.getElementById("feedback").classList.contains("show"))return;selected=i;document.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));el.classList.add("selected")}
+function checkAnswer(){let q=banks[skill][index];if(selected===null){document.getElementById("feedback").textContent="Choose the answer that feels best, mero cutiee baccha mero Sanu. No rush. 💗";document.getElementById("feedback").className="feedback show try";return}
+ let ok=selected===q.answer,fb=document.getElementById("feedback");fb.className="feedback show "+(ok?"good":"try");
+ fb.innerHTML=ok?"🌟 <b>That's correct, mero cutiee baccha mero Sanu!</b> Look at you shining! Keep trusting your preparation. 💗":`🌷 <b>That's okay, mero cutiee baccha mero Sanu.</b> Every mistake is a little lesson. The correct answer is <b>${q.options[q.answer]}</b>.<br>${q.explain}`;
+ document.querySelectorAll(".option").forEach((b,i)=>{if(i===q.answer)b.classList.add("correct");else if(i===selected)b.classList.add("wrong")});
+ markDone();if(ok)confetti();document.getElementById("check").classList.add("hidden");document.getElementById("next").classList.remove("hidden");}
+function move(d){if(d===1&&(skill==="writing"||skill==="speaking")){markDone();}if(index===99){goHome();return}index=Math.max(0,Math.min(99,index+d));render()}
+function markDone(){completed[skill]=completed[skill]||[];if(!completed[skill].includes(index))completed[skill].push(index);localStorage.setItem("roshniDone",JSON.stringify(completed));updateProgress()}
+function updateProgress(){let n=Object.values(completed).reduce((a,v)=>a+(v||[]).length,0);document.getElementById("overall").textContent=`${n} / 400 completed`;document.getElementById("overallbar").style.width=(n/400*100)+"%"}
+function toggleSample(){document.getElementById("sample").classList.toggle("show")}
+function playAudio(){let q=banks.listening[index];if(!("speechSynthesis"in window)){alert("Audio playback is not supported in this browser.");return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(q.audio);u.rate=.88;u.lang="en-US";speechSynthesis.speak(u)}
+function speakPrompt(){let q=banks.speaking[index];if(!("speechSynthesis"in window))return;let u=new SpeechSynthesisUtterance(q.topic);u.rate=.9;speechSynthesis.speak(u)}
+function startSpeech(){let SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){document.getElementById("speechResult").textContent="Speech recognition is not available in this browser. Try Chrome, or record yourself and listen back.";return}let r=new SR();r.lang="en-US";r.interimResults=false;r.onresult=e=>document.getElementById("speechResult").textContent="You said: "+e.results[0][0].transcript;r.onerror=()=>document.getElementById("speechResult").textContent="Microphone practice could not start. Check browser microphone permission.";r.start();document.getElementById("speechResult").textContent="Listening... speak now, mero cutiee baccha mero Sanu."}
+function confetti(){let bits=["💗","✨","🌸","⭐","💕"];for(let i=0;i<24;i++){let e=document.createElement("div");e.className="confetti";e.textContent=bits[Math.floor(Math.random()*bits.length)];e.style.left=Math.random()*100+"vw";e.style.animationDelay=Math.random()*.5+"s";document.body.appendChild(e);setTimeout(()=>e.remove(),2300)}}
+updateProgress();
+</script>
+</body></html>
